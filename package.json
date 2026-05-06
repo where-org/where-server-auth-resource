@@ -1,0 +1,17 @@
+{
+  "name": "@where-org/where-server-auth-resource",
+  "version": "0.1.0",
+  "description": "where-server-auth-module. Verifies access tokens and acts as an OAuth 2.0 Resource Server",
+  "license": "MIT",
+  "author": "masafumi sasahara <masafumi@sashara.io> (https://github.com/masafumi-sasahara/)",
+  "homepage": "https://where-org.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/where-org/where-server-auth-resource.git"
+  },
+  "keywords": [
+    "where-server", "where-server-auth-module"
+  ],
+  "type": "module",
+  "main": "index.js"
+}
